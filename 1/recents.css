@@ -1,0 +1,35 @@
+.sort-dropdown {
+    position: relative;
+    display: inline-block;
+}
+.sort-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.sort-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 110%;
+    background: #282828;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+    min-width: 160px;
+    z-index: 200;
+    padding: 6px 0;
+}
+.sort-menu.show {
+    display: block;
+}
+.sort-option {
+    padding: 10px 18px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.15s;
+}
+.sort-option.active,
+.sort-option:hover {
+    background: #393939;
+}

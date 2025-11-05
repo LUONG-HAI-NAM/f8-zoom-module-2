@@ -1,0 +1,34 @@
+
+[
+	{
+		"id": 1,
+		"name": "Flowers",
+		"artist": "Miley Cyrus"
+	},
+	{
+		"id": 2,
+		"name": "Anti-Hero",
+		"artist": "Taylor Swift"
+	},
+	{
+		"id": 3,
+		"name": "Lối Nhỏ",
+		"artist": "Đen"
+	},
+	{
+		"id": 4,
+		"name": "As It Was",
+		"artist": "Harry Styles"
+	},
+	{
+		"id": 5,
+		"name": "Unholy",
+		"artist": "Sam Smith ft. Kim Petras"
+	},
+	{
+		"id": 6,
+		"name": "Cho Tôi Lang Thang",
+		"artist": "Đen"
+	}
+]
+

@@ -1,0 +1,16 @@
+.library-search-input {
+    margin-left: 8px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    width: 140px;
+    transition: width 0.2s;
+}
+.library-search-input:focus {
+    width: 180px;
+    background: #282828;
+}
